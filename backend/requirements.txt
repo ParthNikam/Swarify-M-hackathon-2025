@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pocketbase
+pydantic
+pydub
+matplotlib
+pillow
+crepe
+numpy
+librosa
+python-multipart
+tensorflow
+keras
